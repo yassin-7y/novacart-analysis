@@ -1,0 +1,6 @@
+*.pbix~
+.pbi/
+**/.pbi/
+*.pbip.local
+.DS_Store
+Thumbs.db
